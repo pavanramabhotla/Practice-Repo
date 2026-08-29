@@ -1,0 +1,16 @@
+{
+  "name": "Kevin Cookie Company site",
+  "terminals": [
+    {
+      "name": "static-server",
+      "command": "python3 -m http.server 8000",
+      "description": "Serves the static HTML site (index.htm, secret recipe.htm) on port 8000. Open http://localhost:8000/ for the directory listing."
+    }
+  ],
+  "ports": [
+    {
+      "name": "web",
+      "port": 8000
+    }
+  ]
+}
